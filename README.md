@@ -26,14 +26,20 @@ Cuenta con un catálogo de productos y un carrito de compras que permite gestion
 
 
 ### Versión de escritorio
+
+####Portada en su versión escritorio
 ![Serena portada escritorio](./Screenshots/Portada-escritorio.png)
 
+####Carrusel en su versión escritorio
 ![Serena carrusel escritorio](./Screenshots/Carrusel-escritorio.png)
 
+####Sección de combos en su versión escritorio
 ![Serena combos escritorio](./Screenshots/Combos-escritorio.png)
 
+####Sección de puntos de entrega en su versión escritorio
 ![Serena puntos de entrega escritorio](./Screenshots/Entrega-escritorio.png)
 
+####Sección de pedidos en su versión escritorio
 ![Serena pedidos escritorio](./Screenshots/Pedido-escritorio.png)
 
 ### Versión móvil
